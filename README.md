@@ -10,6 +10,7 @@
 
 | Projet | Ce que c'est | Technologies |
 |---|---|---|
+| [**Carte porteuse CM5**](https://github.com/taha-jorfaoui/rpi-cm5-carrier-board) | Carte porteuse industrielle pour Raspberry Pi CM5, nœud Edge-AI de maintenance prédictive (PCB 6 couches, 80 % de validation) | EasyEDA Pro, USB, Ethernet, PCIe, 4G LTE, RS-485 |
 | [**FODEX**](https://github.com/taha-jorfaoui/fodex-fod-detection-robot) | Robot autonome de détection de débris sur piste d'atterrissage (95 % de détection) | Arduino, Raspberry Pi 5, YOLOv5 Nano, PID, MATLAB/Simulink |
 | [**IoT espaces verts**](https://github.com/taha-jorfaoui/iot-smart-green-spaces) | Chaîne IoT de bout en bout, du capteur au dashboard | Arduino, Bluetooth, Node-RED, MQTT, MongoDB Atlas |
 | [**Réseau LoRaWAN**](https://github.com/taha-jorfaoui/lorawan-multitech-gateway-study) | Réseau LoRaWAN privé autour d'une passerelle MultiTech (en cours) | LoRaWAN, ChirpStack, Node-RED |
