@@ -2,7 +2,7 @@
 
 **Ingénieur d'État en systèmes embarqués et télécommunications (ENSEM Casablanca)**, en Master 2 *Capteurs, Électronique et Objets Connectés* à l'Université de Montpellier.
 
-🎯 À la recherche d'un **stage de fin d'études de 5 à 6 mois à partir de début mars 2027** : systèmes embarqués, IoT, électronique numérique / FPGA, robotique. Mobile partout en France.
+🎯 À la recherche d'un **stage de fin d'études de 4 à 6 mois à partir de début mars 2027** : systèmes embarqués, IoT, électronique numérique / FPGA, robotique. Mobile partout en France.
 
 📫 Me contacter : [LinkedIn — Taha Jorfaoui](https://www.linkedin.com/in/taha-jorfaoui)
 
