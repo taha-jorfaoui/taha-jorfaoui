@@ -27,4 +27,4 @@
 
 ## Langues
 
-Français (C1, TCF) · Anglais (bon niveau, documentation technique)
+Français (C1, TCF) · Anglais (C1, documentation technique)
